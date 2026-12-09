@@ -1,23 +1,23 @@
-# Oentrix Intelligence
+# Oentrix PromptLab
 
-Oentrix Intelligence — AI tool by Oentrix.
+Oentrix PromptLab — AI prompts by Oentrix.
 
 ## About
 
-The live site presents Oentrix Intelligence as an intelligent AI workspace with a chat interface. Visitors can start a new chat, ask questions, attach an image or use voice controls, and the homepage links to login and registration for saving projects and history.
+The live site presents Oentrix PromptLab as a place to discover and share premium AI prompts. Its homepage highlights prompts for tools such as ChatGPT, Claude, Gemini and Midjourney, with explore, categories, AI models, AI commands and blog sections.
 
 ## Features / Services
 
-- AI chat workspace with a new chat option
-- Ask questions or ask to create a photo from the message box
-- Image attachment in the chat interface
-- Voice chat mode and voice input controls
-- New project creation
-- Login and registration for saving projects, search and history
+- Explore prompts by category and AI model
+- Search prompts, categories and AI models from the homepage
+- Featured, trending and new arrival prompt sections
+- Submit a prompt and become a creator
+- Favourites, preview, share and save prompt actions
+- Blog, AI list and AI commands sections
 
 ## Website
 
-[https://intelligence.oentrix.com](https://intelligence.oentrix.com)
+[https://promptlab.oentrix.com](https://promptlab.oentrix.com)
 
 ## Repository structure
 
